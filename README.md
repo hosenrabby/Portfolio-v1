@@ -11,7 +11,7 @@ Built with **Next.js, TailwindCSS, GSAP** for smooth UI/UX.
 ---
 
 ## 🚀 Live Demo
-👉 [Visit My Portfolio](https://your-portfolio-link.com)
+👉 [Visit My Portfolio](https://hosenrabby-dev.vercel.app/)
 
 ---
 
