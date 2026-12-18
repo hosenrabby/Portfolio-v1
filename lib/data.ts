@@ -101,6 +101,65 @@ export const MY_STACK = {
 
 export const PROJECTS: IProject[] = [
     {
+        title: 'MultiValidator',
+        slug: 'multivalidator',
+        liveUrl: 'https://multivalidator.io/',
+        year: 2024,
+        description: `
+      MultiValidator.io is a high-performance verification service providing email, phone, WhatsApp, and BIN checks with transparent auditability. Built with a modern tech stack, it offers deterministic multi-stage validation, detailed verification traces, and robust billing systems for developers and businesses. <br/> <br/>
+
+      Key Features:<br/>
+      <ul>
+        <li>🔍 Real-time verification for Email, Phone, WhatsApp, and BIN</li>
+        <li>⚡ Verification Quality Tiers: Standard, High, and Extreme retries</li>
+        <li>📦 Bulk Processing: CSV uploads and asynchronous job management</li>
+        <li>🛡️ Domain Intelligence: MX, SPF, DMARC checks and typo suggestions</li>
+        <li>🔐 Secure API: Bearer-token access, rate limiting, and signed webhooks</li>
+        <li>💳 Billing & Credits: Integrated Creem payments with fractional credit units</li>
+        <li>🎨 Dynamic UI: Appearance preferences (theme, font, accent, motion)</li>
+      </ul><br/>
+
+      Technical Highlights:
+      <ul>
+        <li>Orchestrated complex verification logic with Next.js 16 and TypeScript</li>
+        <li>Implemented secure database transactions using Drizzle ORM and PostgreSQL</li>
+        <li>Built an asynchronous bulk processing system with Upstash Redis rate limiting</li>
+        <li>Developed a highly customizable dashboard using Tailwind CSS v4 and shadcn/ui</li>
+      </ul>
+      `,
+        role: `
+      Full Stack Developer <br/>
+      Designed and developed the entire ecosystem:
+      <ul>
+        <li>✅ Core Engine: Built a deterministic validation engine for multi-stage checks</li>
+        <li>🎨 Frontend Architecture: Created a responsive, themeable dashboard using Next.js 16</li>
+        <li>🔄 Billing System: Integrated Creem for secure subscriptions and credit management</li>
+        <li>🖥️ API Design: Developed a robust REST API with HMAC-signed webhook delivery</li>
+        <li>🚀 Infrastructure: Configured Docker deployment with high-availability considerations</li>
+        <li>🧩 Security: Implemented SSRF hardening and TOTP guards for critical actions</li>
+      </ul>
+      `,
+        techStack: [
+            'Next.js 16',
+            'TypeScript',
+            'PostgreSQL',
+            'Drizzle ORM',
+            'Supabase',
+            'Creem',
+            'Upstash Redis',
+            'Tailwind CSS v4',
+            'shadcn/ui',
+        ],
+        thumbnail: '/projects/thumbnail/Multivalidator-thumbnail.png',
+        longThumbnail: '/projects/long/Multivalidator-thumbnail.png',
+        images: [
+            '/projects/images/Multivalidator_1.png',
+            '/projects/images/Multivalidator_2.png',
+            '/projects/images/Multivalidator_3.png',
+            '/projects/images/Multivalidator_4.png',
+        ],
+    },
+    {
         title: 'Review Tracker',
         slug: 'review-tracker',
         liveUrl: 'https://service-review-tracker.netlify.app/',
@@ -337,9 +396,14 @@ export const PROJECTS: IProject[] = [
 
 export const MY_EXPERIENCE = [
     {
+        title: 'Web Developer',
+        company: 'BrightX BD Ltd',
+        duration: 'Oct 2026 - Present',
+    },
+    {
         title: 'QA And Senior Executive',
         company: 'Acme AI Ltd',
-        duration: 'Dec 2023 - Present',
+        duration: 'Dec 2023 - Sep 2026',
     },
     {
         title: 'Web Developer (Intern)',

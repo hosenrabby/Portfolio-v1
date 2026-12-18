@@ -112,9 +112,9 @@ const Project = ({ index, project, selectedProject, onMouseEnter }: Props) => {
                     src={project.thumbnail}
                     alt="Project"
                     width="300"
-                    height="200"
+                    height="400"
                     className={cn(
-                        'w-full object-cover mb-6 aspect-[3/2] object-top',
+                        'w-full object-cover mb-6 aspect-[3/2] object-top h-full',
                     )}
                     key={project.slug}
                     loading="lazy"

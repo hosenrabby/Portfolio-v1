@@ -55,3 +55,8 @@
         @apply pl-5 mt-2 list-disc;
     }
 }
+
+.yarl__root,
+.yarl__root * {
+    cursor: auto !important;
+}

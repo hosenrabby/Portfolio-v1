@@ -51,12 +51,14 @@ export default function RootLayout({
                 a.appendChild(r);
             })(window,document,'https://static.hotjar.com/c/hotjar-','.js?sv=');`}
             </Script>
-            <body className={`${antonFont.variable} ${robotoFlex.variable} antialiased`} >
+            <body className={`${antonFont.variable} ${robotoFlex.variable} antialiased`} suppressHydrationWarning>
                 <ReactLenis
                     root
                     options={{
                         lerp: 0.1,
-                        duration: 1.4,
+                        duration: 1.2,
+                        smoothWheel: true,
+                        wheelMultiplier: 1,
                     }}
                 >
                     <Navbar />
