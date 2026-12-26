@@ -6,6 +6,7 @@ import { useGSAP } from '@gsap/react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/all';
 import React from 'react';
+import Image from 'next/image';
 import { GoArrowUpRight } from 'react-icons/go';
 import { GENERAL_INFO } from '@/lib/data';
 
@@ -72,12 +73,12 @@ const Banner = () => {
                     </div>
                 </div>
                 <div className='bg-primary/30 rounded-tl-full'>
-                    <img src="/projects/ProfileImg/forBannerProfile.png" alt="" />
+                    <Image src="/projects/ProfileImg/forBannerProfile.png" alt="Hosen Rabby Profile" width={500} height={500} priority />
                 </div>
                 <div className="md:absolute bottom-[10%] right-[4%] flex md:flex-col gap-4 md:gap-8 text-center md:text-right">
                     <div className="slide-up-and-fade">
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
-                            1+
+                            3+
                         </h5>
                         <p className="text-muted-foreground">
                             Years of Experience
@@ -95,7 +96,7 @@ const Banner = () => {
                         <h5 className="text-3xl sm:text-4xl font-anton text-primary mb-1.5">
                             50+
                         </h5>
-                        <p className="text-muted-foreground">Satisfied client</p>
+                        <p className="text-muted-foreground">Satisfied Clients</p>
                     </div>
                 </div>
             </div>
